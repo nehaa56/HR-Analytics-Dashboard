@@ -51,7 +51,7 @@ The dashboard presents key HR metrics through interactive visualisations, helpin
 HR-Analytics-Dashboard/
 │
 ├── 01_Dataset/
-│   └── HR_Analytics_Dataset.xlsx
+│   └── HR-Analytics-4.csv
 │
 ├── 02_PowerBI/
 │   ├── HR_Analytics_Dashboard.pbix
